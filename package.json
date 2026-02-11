@@ -1,0 +1,24 @@
+{
+  "name": "claude-code-git-watcher",
+  "version": "1.0.0",
+  "description": "A cyberpunk cat that guards your git repo from AI agent mishaps. Detects stashes, dangling commits, and other invisible work that AI coding agents can create.",
+  "scripts": {
+    "git:watch": "powershell.exe -ExecutionPolicy Bypass -File scripts/git-watcher.ps1",
+    "git:tray": "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File scripts/git-watcher-tray.ps1",
+    "git:health": "powershell.exe -ExecutionPolicy Bypass -File scripts/git-health-check.ps1"
+  },
+  "keywords": [
+    "claude-code",
+    "git",
+    "watcher",
+    "ai-safety",
+    "coding-agent",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
